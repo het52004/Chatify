@@ -1,6 +1,4 @@
-import 'dotenv/config'
-
-export default {
+{
   "expo": {
     "name": "Chatify",
     "slug": "Chatify",
@@ -10,9 +8,6 @@ export default {
     "scheme": "chatify",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
-    "extra": {
-      "clerkPublishableKey": process.env.EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY
-    },
     "ios": {
       "supportsTablet": true
     },
